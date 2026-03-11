@@ -1,0 +1,32 @@
+\documentclass{article}
+\usepackage{laudate}
+\usepackage{pgfpages}
+\usepackage[paperwidth=3.5in,
+            paperheight=5.5in,
+            top=0.25in,
+            bottom=0.25in,
+            left=0.25in,
+            right=0.25in,
+            %showframe
+           ]{geometry}
+\usepackage{graphicx}
+\graphicspath{{./icons/}}
+
+\pgfpagesuselayout{2 on 1}[letterpaper]
+
+\pgfpageslogicalpageoptions{1}{
+  border code=\pgfusepath{stroke},
+  resized height=5.5in
+}
+\pgfpageslogicalpageoptions{2}{
+  border code=\pgfusepath{stroke},
+  resized height=5.5in
+}
+
+\usepackage{subfiles}
+
+\begin{document}
+
+\subfile{cards/litania_humilitatis.tex}
+
+\end{document}

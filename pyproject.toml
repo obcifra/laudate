@@ -1,0 +1,9 @@
+[project]
+name = "laudate"
+version = "0.1.0"
+description = "A desiderio, ut aliis praeterear, libera me Domine."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "latex-rubber>=1.6.7",
+]

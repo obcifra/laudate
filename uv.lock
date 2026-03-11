@@ -1,0 +1,23 @@
+version = 1
+revision = 3
+requires-python = ">=3.13"
+
+[[package]]
+name = "latex-rubber"
+version = "1.6.7"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/7a/73/e44b5c22a998f8557d19b0610bfc59fe5a4aff8e720dd8b4402a907576c3/latex_rubber-1.6.7.tar.gz", hash = "sha256:23bbebf05ea0c7d93efc8bf3966fef0dcef9d350c10a7137936535084fa1c565", size = 364545, upload-time = "2024-12-09T21:12:52.417Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e3/8a/6ae019f1c4bbbc5f2f62154d456bd16bf5eca3a97a38c769392fa359c027/latex_rubber-1.6.7-py3-none-any.whl", hash = "sha256:b012ac1d2668fabe9d2848635bc5b5391cdce0a2aa0fe1f1c66651547e2b9038", size = 360968, upload-time = "2024-12-09T21:12:49.659Z" },
+]
+
+[[package]]
+name = "laudate"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "latex-rubber" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "latex-rubber", specifier = ">=1.6.7" }]
