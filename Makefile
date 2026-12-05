@@ -7,3 +7,6 @@ all:  ## Compile paper
 
 clean:  ## Clean output files
 	rubber --clean $(PAPER)
+
+typst:  ## Compile the Typst prototype card(s)
+	typst compile --root . --font-path fonts cards/ave.typ ave.pdf
